@@ -1,0 +1,6 @@
+{
+  "name": "LALUBBYCLIPPER",
+  "description": "Intelligent AI video clipping studio that turns long-form videos and social media links into up to 20 viral-ready short clips with bold synchronized subtitles and batch export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
